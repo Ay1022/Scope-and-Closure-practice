@@ -12,3 +12,29 @@
 // 120
 
 // your code
+function makeAccount(balance){
+    let amount = balance;
+    return {
+        deposit: (value) => {
+            amount += value;
+        },
+        withdraw: (value) => {
+            if (amount < value) {
+                return false;
+            } else {
+                amount -= value;
+                return true;
+            }
+        },
+
+        getBalance: () => amount
+    };
+}
+const account = makeAccount(100);
+
+account.deposit(50);
+
+console.log(account.withdraw(200));
+console.log(account.getBalance());
+console.log(account.withdraw(30));
+console.log(account.getBalance());

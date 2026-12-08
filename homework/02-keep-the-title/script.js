@@ -11,7 +11,7 @@
 let title = "Shop";
 
 function getSaleTitle() {
-  title = "Sale";
+  const title = "Sale";
   return title;
 }
 

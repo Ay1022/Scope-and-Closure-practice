@@ -10,3 +10,13 @@
 // 30 USD
 
 // your code
+function makeFormatter(currency){
+    return function (number){
+        return `${number} ${currency}`
+    }
+}
+
+const inOmr = makeFormatter("OMR")
+const inUsd = makeFormatter("USD")
+console.log(inOmr(12))
+console.log(inUsd(30))

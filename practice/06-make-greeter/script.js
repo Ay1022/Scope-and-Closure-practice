@@ -10,3 +10,14 @@
 // Hi, Omar!
 
 // your code
+function makeGreeter(greeting){
+    return function(name){
+        return greeting + ',' + name + "!";
+    }
+
+}
+
+const sayHello = makeGreeter("Hello")
+const sayHi = makeGreeter("Hi")
+console.log(sayHello("Aisha"))
+console.log(sayHi("Omar"))

@@ -11,3 +11,10 @@
 const words = ["pen", "table", "cup", "window", "keyboard"];
 
 // your code
+function longerThan(length){
+    return (word)=>{
+       return word.length > length
+    }
+}
+console.log(words.filter(longerThan(3)))
+console.log(words.filter(longerThan(5)))

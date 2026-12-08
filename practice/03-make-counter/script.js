@@ -9,5 +9,16 @@
 // 1
 // 2
 // 3
-
 // your code
+function makeCounter(){
+    let counter =1;
+    return ()=> {
+       return counter++;    
+    }
+}
+const first = makeCounter();
+
+console.log(first());
+console.log(first());
+console.log(first());
+

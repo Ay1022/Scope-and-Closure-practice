@@ -12,3 +12,15 @@
 // 0
 
 // your code
+function makeCountdown(start){
+    let number =1;
+    return ()=>{
+        if (start > 0)
+            return start -= number;
+        else return start
+    }
+}
+const countdown = makeCountdown(2)
+console.log(countdown())
+console.log(countdown())
+console.log(countdown())

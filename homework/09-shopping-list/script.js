@@ -13,3 +13,18 @@
 // ["Milk", "Bread"]
 
 // your code
+function makeList(){
+    let arr =[];
+    return {
+        add:(item)=> arr.push(item),
+        count:()=> arr.length,
+        getAll: ()=> arr.slice()
+    }
+}
+const shoppingList = makeList()
+shoppingList.add("Milk")
+shoppingList.add("Bread")
+console.log(shoppingList.count())
+shoppingList.getAll().push("Eggs")
+console.log(shoppingList.count())
+console.log(shoppingList.getAll())

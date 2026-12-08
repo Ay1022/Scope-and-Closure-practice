@@ -12,3 +12,8 @@
 let discount = 0.1;
 
 // your code
+function priceWithDiscount(price) {
+    discount = discount * price
+    return price -= discount;
+}
+console.log(priceWithDiscount(100))

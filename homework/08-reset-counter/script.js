@@ -11,3 +11,17 @@
 // 10
 
 // your code
+function createCounter(start){
+    let count =start;
+    return {
+        increment:()=>count++,
+        reset:()=>count=start,
+        getValue:()=>count
+        }
+}
+const counter = createCounter(10)
+counter.increment()
+counter.increment()
+console.log(counter.getValue())
+counter.reset()
+console.log(counter.getValue())

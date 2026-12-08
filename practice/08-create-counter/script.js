@@ -9,5 +9,20 @@
 // Expected result:
 // 6
 // 0
+function createCounter(start){
+    let value = start;
+    return {
+        increment:()=>value++,
+        decrement:()=>value--,
+        getValue:()=> value
+    }
+}
 
-// your code
+const counter = createCounter(5);
+const counter1 = createCounter(0);
+counter.increment()
+counter.increment()
+counter.decrement()
+console.log((counter.getValue()))
+console.log((counter1.getValue()))
+

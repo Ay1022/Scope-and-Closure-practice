@@ -13,3 +13,15 @@
 // 15
 
 // your code
+function makeStepCounter(step){
+    let counter = 0;
+    return  ()=>{
+        return counter += step;
+    }  
+}
+const byFive = makeStepCounter((5))
+console.log(byFive())
+console.log(byFive())
+const bytwo = makeStepCounter(2)
+console.log(bytwo())
+console.log(byFive())

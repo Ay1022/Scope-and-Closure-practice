@@ -12,3 +12,10 @@
 const shop = "Book Store";
 
 // your code
+function makeCityMessage(city){
+    return function greet(name){
+        return `${name} from ${city} ,welcome to ${shop}! `
+    }
+}
+const fromMuscat = makeCityMessage("Muscat")
+console.log(fromMuscat("Aisha"))
